@@ -122,7 +122,9 @@ Get started with Transformers right away with the [Pipeline](https://huggingface
 
 Instantiate a pipeline and specify model to use for text generation. The model is downloaded and cached so you can easily reuse it again. Finally, pass some text to prompt the model.
 
+
 ```py
+# The first time you run this, the model will be downloaded and cached locally.
 from transformers import pipeline
 
 pipeline = pipeline(task="text-generation", model="Qwen/Qwen2.5-1.5B")
